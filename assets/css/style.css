@@ -5,3 +5,113 @@
 @media(max-width:800px){.section-shell,.nav-wrap{width:min(100% - 40px,650px)}.primary-nav{gap:18px}.hero-grid{gap:35px}.hero{min-height:630px}.about-grid,.work-intro,.capability-grid,.research-grid{gap:45px}.project-card{grid-template-columns:25px 1fr 1fr;gap:18px}.project-visual{min-height:220px}.project-topline{flex-direction:column;align-items:flex-start;gap:3px}}
 @media(max-width:620px){.site-header{height:66px}.section-shell,.nav-wrap{width:calc(100% - 38px)}.menu-toggle{display:flex;margin-left:auto;border:0;background:none;width:35px;height:35px;flex-direction:column;justify-content:center;gap:6px;padding:5px}.menu-toggle span{height:1px;width:23px;background:var(--ink)}.primary-nav{display:none;position:absolute;top:65px;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);padding:22px 20px;flex-direction:column;align-items:flex-start;gap:18px}.primary-nav.is-open{display:flex}.theme-toggle{margin-left:8px}.hero{padding-top:30px;min-height:auto}.hero-topline{align-items:flex-start;gap:12px}.availability{font-size:8px}.hero-grid{grid-template-columns:1fr;padding:55px 0 35px;gap:35px}.hero h1{font-size:clamp(51px,13vw,75px)}.hero-summary{font-size:14px;margin:22px 0}.hero-aside{max-width:220px;margin:0 0 0 auto}.portrait-monogram{font-size:75px}.hero-bottom{gap:15px;align-items:flex-start}.mono,.scroll-cue{font-size:7px}.intro-band{padding:35px 0}.intro-band-inner{grid-template-columns:1fr;gap:15px}.intro-band p{font-size:23px}.section-block{padding-top:65px;padding-bottom:70px}.section-heading{gap:15px}.section-aside{font-size:9px;text-align:right}.about-grid,.work-intro,.capability-grid,.research-grid{grid-template-columns:1fr;gap:25px;padding-top:35px}.about-grid h2,.work-intro h2,.capability-intro h2,.research-grid h2{font-size:46px}.about-copy .lead{font-size:16px}.about-meta{gap:15px}.work-intro{padding-bottom:30px}.work-intro p{font-size:13px}.project-card{grid-template-columns:22px 1fr;gap:12px;padding:25px 0}.project-visual{grid-column:2;min-height:220px}.project-info{grid-column:2}.project-topline{flex-direction:row;flex-wrap:wrap}.project-info h3{font-size:25px}.project-info p{font-size:12px}.capability-grid{gap:35px}.capability-intro p{margin-top:15px}.quote-section{padding:58px 0}.quote-inner blockquote{font-size:30px}.contact-section{padding:65px 0 30px}.contact-inner h2{font-size:55px}.contact-email{font-size:16px;margin-bottom:45px}.contact-bottom{align-items:flex-start;gap:20px;flex-direction:column}.social-links{gap:18px}.site-footer .section-shell{flex-direction:column;align-items:flex-start;gap:6px}.site-footer{padding:18px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* PUBLICATIONS & TECHNICAL WRITING */
+
+.publication-card {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 25px;
+  padding: 27px 0;
+  border-bottom: 1px solid var(--line);
+  align-items: center;
+}
+
+.publication-image {
+  height: 155px;
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: var(--paper-2);
+}
+
+.publication-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.publication-image:hover img {
+  transform: scale(1.07);
+}
+
+.publication-number {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: var(--paper);
+  color: var(--accent);
+  padding: 5px 9px;
+  font: 10px var(--mono);
+}
+
+.publication-content {
+  padding: 5px 0;
+}
+
+.publication-content h3 {
+  font: 600 21px/1.2 var(--serif);
+  letter-spacing: -0.025em;
+  margin: 10px 0;
+  max-width: 420px;
+}
+
+.publication-content p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--muted);
+  margin: 0 0 14px;
+  max-width: 430px;
+}
+
+.publication-content .research-type {
+  font-size: 8px;
+  color: var(--accent);
+  line-height: 1.5;
+}
+
+.publication-content .project-link {
+  display: inline-block;
+  font-size: 10px;
+}
+
+/* TABLET */
+@media (max-width: 800px) {
+  .publication-card {
+    grid-template-columns: 150px 1fr;
+    gap: 18px;
+  }
+
+  .publication-image {
+    height: 145px;
+  }
+
+  .publication-content h3 {
+    font-size: 18px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 620px) {
+  .publication-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 25px 0;
+  }
+
+  .publication-image {
+    height: 210px;
+    width: 100%;
+  }
+
+  .publication-content h3 {
+    font-size: 23px;
+    max-width: 100%;
+  }
+
+  .publication-content p {
+    font-size: 13px;
+  }
+}

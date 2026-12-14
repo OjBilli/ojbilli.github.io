@@ -115,3 +115,296 @@
     font-size: 13px;
   }
 }
+
+/* PROJECT VISUALS: INTEGRATIONS, WEB3 AND CLOUD */
+
+.integration-art {
+  width: 88%;
+  height: 75%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.integration-label {
+  position: absolute;
+  top: 4px;
+  left: 0;
+  font: 8px var(--mono);
+  letter-spacing: .08em;
+  color: #51516b;
+}
+
+.integration-center {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: #35336e;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font: 700 19px var(--sans);
+  z-index: 2;
+  box-shadow: 0 10px 30px #25234b33;
+}
+
+.integration-center small {
+  font: 7px var(--mono);
+  margin-top: 5px;
+}
+
+.integration-node {
+  position: absolute;
+  background: #faf9f5;
+  padding: 9px 11px;
+  font: 8px var(--mono);
+  color: #333;
+  box-shadow: 0 5px 18px #00000012;
+  z-index: 3;
+}
+
+.node-one { top: 17%; left: 2%; }
+.node-two { top: 20%; right: 0; }
+.node-three { bottom: 5%; left: 35%; }
+
+.integration-connect {
+  position: absolute;
+  width: 75%;
+  height: 65%;
+  border: 1px dashed #7774a9;
+  border-radius: 50%;
+}
+
+/* MALO WALLET */
+
+.wallet-card {
+  width: 190px;
+  height: 112px;
+  padding: 14px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #35336e, #706caa);
+  color: white;
+  box-shadow: 0 12px 25px #35336e33;
+  transform: rotate(-5deg);
+  z-index: 2;
+}
+
+.wallet-card > span {
+  font: 8px var(--mono);
+  letter-spacing: .1em;
+}
+
+.wallet-card strong {
+  display: block;
+  font: 19px var(--serif);
+  margin-top: 12px;
+}
+
+.wallet-balance {
+  font: 7px var(--mono);
+  margin-top: 7px;
+  color: #deddf7;
+}
+
+.wallet-orbs {
+  position: absolute;
+  right: 13px;
+  bottom: 12px;
+  display: flex;
+}
+
+.wallet-orbs i {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #d4a7e9;
+  margin-left: -4px;
+}
+
+.wallet-orbs i:nth-child(2) { background: #e6d8a9; }
+.wallet-orbs i:nth-child(3) { background: #a6c9d9; }
+
+.wallet-chain {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  font: 8px var(--mono);
+  color: #35336e;
+}
+
+/* TOPEDGE / AWS / DOMAIN */
+
+.cloud-art {
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cloud-symbol {
+  font-size: 65px;
+  line-height: 1;
+  color: #557b65;
+}
+
+.cloud-domain {
+  font: 9px var(--mono);
+  color: #354d3d;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.cloud-flow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.cloud-flow span {
+  background: #fff;
+  padding: 7px 9px;
+  color: #354d3d;
+  font: 8px var(--mono);
+}
+
+.cloud-flow b {
+  color: #557b65;
+}
+
+/* PROJECT BUTTONS */
+
+.project-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  background: var(--ink);
+  color: var(--paper);
+  border: 1px solid var(--ink);
+  padding: 11px 15px;
+  font: 10px var(--mono);
+  letter-spacing: .03em;
+  transition: all .25s ease;
+  text-decoration: none;
+}
+
+.project-button span {
+  color: var(--accent);
+  font-size: 15px;
+}
+
+.project-button:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.project-button:hover span {
+  color: #fff;
+}
+
+.project-info .project-status {
+  display: block;
+  margin-top: 13px;
+  font-size: 9px;
+}
+
+/* RESPONSIVE VISUALS */
+
+@media (max-width: 620px) {
+  .integration-art {
+    width: 90%;
+  }
+
+  .integration-center {
+    width: 85px;
+    height: 85px;
+  }
+
+  .wallet-card {
+    width: 175px;
+  }
+
+  .cloud-domain {
+    font-size: 8px;
+  }
+
+  .project-button {
+    padding: 12px 15px;
+  }
+}
+
+
+/* SCRATCH PROJECT SHOWCASE */
+
+.scratch-projects {
+  margin-top: 22px;
+  border-top: 1px solid var(--line);
+}
+
+.scratch-project {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  gap: 13px;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--line);
+  align-items: start;
+}
+
+.scratch-icon {
+  width: 38px;
+  height: 38px;
+  background: var(--accent-soft);
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  border-radius: 6px;
+}
+
+.scratch-project-info > span {
+  color: var(--accent);
+  font: 8px var(--mono);
+  letter-spacing: .07em;
+}
+
+.scratch-project-info h4 {
+  font: 600 17px var(--serif);
+  margin: 5px 0;
+  color: var(--ink);
+}
+
+.scratch-project-info p {
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.65;
+  margin: 0 0 9px;
+}
+
+.scratch-project-info a {
+  display: inline-block;
+  color: var(--accent);
+  font: 10px var(--mono);
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 3px;
+  transition: opacity .2s ease;
+}
+
+.scratch-project-info a:hover {
+  opacity: .65;
+}
+
+@media (max-width: 620px) {
+  .scratch-project {
+    grid-template-columns: 38px 1fr;
+    gap: 10px;
+  }
+
+  .scratch-project-info h4 {
+    font-size: 18px;
+  }
+
+  .scratch-project-info p {
+    font-size: 12px;
+  }
+}
